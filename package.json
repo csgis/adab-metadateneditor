@@ -8,7 +8,7 @@
     "buildWatch": "vue-cli-service build --mode production --watch",
     "lint": "vue-cli-service lint",
     "build:ghpages": "PUBLIC_PATH=/adab-metadateneditor/ OUTPUT_DIR=./dist-ghpages vue-cli-service build --mode production && cp dist-ghpages/index.html dist-ghpages/404.html && touch dist-ghpages/.nojekyll && rm -f dist-ghpages/.htaccess",
-    "deploy:ghpages": "npm run build:ghpages && gh-pages -d dist-ghpages --dotfiles -m \"Deploy build to GitHub Pages\""
+    "deploy:ghpages": "npm run build:ghpages && ./scripts/deploy-ghpages.sh"
   },
   "dependencies": {
     "axios": "^1.22.0",
@@ -31,7 +31,6 @@
     "@vue/cli-service": "^5.0.9",
     "eslint": "^8.57.1",
     "eslint-plugin-vue": "^9.33.0",
-    "gh-pages": "^6.3.0",
     "jquery": "^3.7.1",
     "less": "^4.2.0",
     "less-loader": "^12.2.0"
