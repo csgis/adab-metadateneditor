@@ -1,0 +1,85 @@
+@baseElm : {
+	height                : 2em;
+	borderRadius          : 3px;
+	padding               : 0.5em;
+	border                : 1px solid fade( black, 20 );
+	//border                : 1px solid red;
+	hoverBorder           : 1px solid fade( black, 35 );
+	focusBorder           : 2px solid fade( black, 35 );
+	activeBackgroundColor : lighten( rgb( 22, 105, 255 ), 8 );
+	activeForegroundColor : white;
+	transition            : all 0.1s ease;
+}
+@buttonElm : {
+	height                : @baseElm[height];
+	borderRadius          : @baseElm[borderRadius];
+	paddingLeft           : 1em; //@baseElm[padding];
+	paddingRight          : 1em; //@baseElm[padding];
+	labelPadding          : @baseElm[padding]/2 0;
+	border                : @baseElm[border];
+	hoverBorder           : @baseElm[hoverBorder];
+	focusBorder           : @baseElm[focusBorder];
+	activeBackgroundColor : @baseElm[activeBackgroundColor];
+	activeForegroundColor : @baseElm[activeForegroundColor];
+	hoverBackgroundColor  : darken( @baseElm[activeBackgroundColor], 5 );
+	transition            : @baseElm[transition];
+}
+@checkboxElm : {
+	height                : @baseElm[height];
+	paddingLeft           : 0;
+	paddingRight          : @baseElm[padding];
+	labelPadding          : @baseElm[padding]/2 0;
+	border                : @baseElm[border];
+	hoverBorder           : @baseElm[hoverBorder];
+	focusBorder           : @baseElm[focusBorder];
+	activeBackgroundColor : @baseElm[activeBackgroundColor];
+	activeForegroundColor : @baseElm[activeForegroundColor];
+}
+@radioElm : {
+	height                : @checkboxElm[height];
+	paddingLeft           : @checkboxElm[paddingLeft];
+	paddingRight          : @checkboxElm[paddingRight];
+	labelPadding          : @checkboxElm[labelPadding];
+	border                : @checkboxElm[border];
+	hoverBorder           : @checkboxElm[hoverBorder];
+	focusBorder           : @checkboxElm[focusBorder];
+	activeBackgroundColor : @checkboxElm[activeBackgroundColor];
+	activeForegroundColor : @checkboxElm[activeForegroundColor];
+}
+@textElm : {
+	height                : @baseElm[height];
+	paddingLeft           : @baseElm[padding];
+	borderRadius          : @baseElm[borderRadius];
+	border                : @baseElm[border];
+	hoverBorder           : @baseElm[hoverBorder];
+	backgroundColor       : darken( white, 5 );
+}
+@dateElm : {
+	height                : @baseElm[height];
+	paddingLeft           : @baseElm[padding]*0.4;
+	borderRadius          : @baseElm[borderRadius];
+	border                : @baseElm[border];
+	hoverBorder           : @baseElm[hoverBorder];
+	backgroundColor       : darken( white, 5 );
+}
+@textareaElm : {
+	height                : @baseElm[height]*4;
+	padding               : @baseElm[padding];
+	borderRadius          : @baseElm[borderRadius];
+	border                : @baseElm[border];
+	hoverBorder           : @baseElm[hoverBorder];
+	backgroundColor       : darken( white, 5 );
+}
+@selectElm : {
+	height                   : @baseElm[height];
+	paddingLeft              : @baseElm[padding];
+	multipleMinHeight        : @baseElm[height]*4;
+	multipleMaxHeight        : @baseElm[height]*8;
+	borderRadius             : @baseElm[borderRadius];
+	border                   : @baseElm[border];
+	hoverBorder              : @baseElm[hoverBorder];
+	backgroundColor          : darken( white, 5 );
+	filterBarBackgroundColor : darken( white, 15 );
+	activeBackgroundColor    : @baseElm[activeBackgroundColor];
+	activeForegroundColor    : @baseElm[activeForegroundColor];
+}

@@ -1,0 +1,79 @@
+{
+  "name": "adab-metadateneditor",
+  "version": "2.0.0-rc1",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve --open",
+    "build": "vue-cli-service build --mode production",
+    "buildWatch": "vue-cli-service build --mode production --watch",
+    "lint": "vue-cli-service lint",
+    "build:ghpages": "PUBLIC_PATH=/adab-metadateneditor/ OUTPUT_DIR=./dist-ghpages vue-cli-service build --mode production && cp dist-ghpages/index.html dist-ghpages/404.html && touch dist-ghpages/.nojekyll && rm -f dist-ghpages/.htaccess",
+    "deploy:ghpages": "npm run build:ghpages && gh-pages -d dist-ghpages --dotfiles -m \"Deploy build to GitHub Pages\""
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "lodash": "^4.17.21",
+    "v-show-slide": "^1.8.3",
+    "vue": "^2.7.16",
+    "vue-axios": "^3.5.2",
+    "vue-drag-drop": "^1.1.4",
+    "vue-i18n": "^8.28.2",
+    "vue-lodash": "^2.1.2",
+    "vue-mq": "^1.0.1",
+    "vue-router": "^3.6.5",
+    "vuex": "^3.6.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/eslint-parser": "^7.25.0",
+    "@vue/cli-plugin-babel": "^5.0.9",
+    "@vue/cli-plugin-eslint": "^5.0.9",
+    "@vue/cli-service": "^5.0.9",
+    "eslint": "^8.57.1",
+    "eslint-plugin-vue": "^9.33.0",
+    "gh-pages": "^6.3.0",
+    "jquery": "^3.7.1",
+    "less": "^4.2.0",
+    "less-loader": "^12.2.0"
+  },
+  "eslintConfig": {
+    "globals": {
+      "window": true,
+      "Papa": true
+    },
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/essential",
+      "eslint:recommended"
+    ],
+    "rules": {
+      "no-console": 0,
+      "no-unused-vars": 0,
+      "no-useless-escape": 0,
+      "no-mixed-spaces-and-tabs": 0,
+      "no-control-regex": 0,
+      "vue/no-unused-components": 0,
+      "vue/multi-word-component-names": 0,
+      "vue/no-mutating-props": 0,
+      "vue/no-child-content": 0,
+      "vue/no-v-text-v-html-on-component": 0
+    },
+    "parserOptions": {
+      "parser": "@babel/eslint-parser",
+      "requireConfigFile": false
+    }
+  },
+  "postcss": {
+    "plugins": {
+      "autoprefixer": {}
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not ie <= 8"
+  ]
+}

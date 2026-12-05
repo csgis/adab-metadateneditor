@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25.621" height="25.621" viewBox="0 0 25.621 25.621">
+  <g id="Gruppe_83" data-name="Gruppe 83" transform="translate(-625 -27)">
+    <line id="Linie_27" data-name="Linie 27" x2="13" y2="13" transform="translate(635.5 37.5)" fill="none" stroke="#0b2cc2" stroke-linecap="round" stroke-width="3"/>
+    <g id="Ellipse_2" data-name="Ellipse 2" transform="translate(625 27)" fill="#fff" stroke="#0b2cc2" stroke-linecap="round" stroke-width="3">
+      <circle cx="10" cy="10" r="10" stroke="none"/>
+      <circle cx="10" cy="10" r="8.5" fill="none"/>
+    </g>
+  </g>
+</svg>

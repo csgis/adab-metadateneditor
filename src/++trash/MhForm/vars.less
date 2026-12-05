@@ -1,0 +1,26 @@
+@baseElm : {
+	height       : 2em;
+	borderRadius : 2px;
+	padding      : 0.3em;
+	border       : 1px solid fade( black, 20 );
+	hoverBorder  : 1px solid fade( black, 30 );
+	transition   : all 0.05s ease;
+}
+@inputElm : {
+	height          : @baseElm[height];
+	paddingLeft     : @baseElm[padding];
+	multipleHeight  : @baseElm[height]*4;
+	borderRadius    : @baseElm[borderRadius];
+	border          : @baseElm[border];
+	hoverBorder     : @baseElm[hoverBorder];
+	backgroundColor : fade( black, 5 );
+}
+@selectElm : {
+	height          : @baseElm[height];
+	paddingLeft     : @baseElm[padding];
+	multipleHeight  : @baseElm[height]*6;
+	borderRadius    : @baseElm[borderRadius];
+	border          : @baseElm[border];
+	hoverBorder     : @baseElm[hoverBorder];
+	backgroundColor : fade( black, 5 );
+}

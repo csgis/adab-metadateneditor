@@ -1,0 +1,31 @@
+const material = [
+	"Keramik",
+	"Baukeramik",
+	"Rotlehm",
+	"Metall unbestimmt",
+	"Gold",
+	"Silber",
+	"Eisen",
+	"Kupferlegierung/Bronze",
+	"Blei",
+	"Glas",
+	"Schlacke",
+	"Bernstein",
+	"Gagat",
+	"Stein",
+	"Silex",
+	"Knochen",
+	"Menschenknochen",
+	"Tierknochen",
+	"Knochenbrand",
+	"Geweih",
+	"Pech",
+	"Holz",
+	"Holzkohle",
+	"Leder",
+	"Textil",
+	"unbest. organisches Material",
+	"Moertel"
+];
+
+export default material;
